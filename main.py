@@ -58,20 +58,20 @@ LINELIST_STORE = {}
 buffer = BytesIO()
 app = FastAPI()
 
-CLIENT_ID = "1d0ff4e3-f01c-476d-8277-9efd8a6c9fdb"
-CLIENT_SECRET = "iRc8Q~1j6G2uArd-gebUwQwZLdEiu2XiQXrjuaf1"
-TENANT_ID = "99e2138a-db4f-43f7-8783-73dc730aec28"
-DRIVE_ID = "b!AXvBSXXnJEq1KPEUgbFHXTp3DOtwn0ZHlpxO47wBC7z7bbOBFg0cQ53ZtyEixoAR"
-BASE_FOLDER_PATH = "Documents/ECEWS ACE5"
+
+CLIENT_ID = ""
+CLIENT_SECRET = ""
+TENANT_ID = ""
+DRIVE_ID = ""
+BASE_FOLDER_PATH = ""
 BASE_FOLDER_PATH_FLAG = "ECEWS ACE-5/Target_f"
-FRONTEND_URL="http://localhost:3000,http://127.0.0.1:3000"
-AUTHORITY = f"https://login.microsoftonline.com/{TENANT_ID}"
-SCOPES = ["https://graph.microsoft.com/.default"]
-GRAPH_BASE_URL="https://graph.microsoft.com/v1.0"
+FRONTEND_URL=""
+AUTHORITY = f""
+SCOPES = [""]
+GRAPH_BASE_URL=""
 LIST_CHILDREN_TEMPLATE="/drives/{DRIVE_ID}/root:/{path}:/children"
 UPLOAD_TEMPLATE="/drives/{DRIVE_ID}/root:/{folder_path}/{filename}:/content"
 DELETE_TEMPLATE="/drives/{DRIVE_ID}/root:/{path}/{filename}"
-
 
 REPORT_VALIDATORS = {
     "HTS Report": validate_hts,
